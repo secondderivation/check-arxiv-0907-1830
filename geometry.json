@@ -1,0 +1,37 @@
+{
+  "geometry_128": {
+    "panels": 128,
+    "phi": 3.136490616537033,
+    "euclidean_chord": 234609.15258754673,
+    "K": 2.1747105211998943e-08,
+    "j_GR": 235000.50000159576,
+    "flat_j_at_common_earth_lapse": 234609.15489669197,
+    "derivative_y_per_unit_j": 4.3189750951029904e-12,
+    "GR_minus_flat_y": 1.6902097616699692e-09,
+    "GR_minus_unit_flat_lapse_y": 1.690219734810714e-09
+  },
+  "geometry_512": {
+    "panels": 512,
+    "phi": 3.1364906165370305,
+    "euclidean_chord": 234609.1525876709,
+    "K": 2.1747105211998943e-08,
+    "j_GR": 235000.50000159576,
+    "flat_j_at_common_earth_lapse": 234609.15489681612,
+    "derivative_y_per_unit_j": 4.3189750951029904e-12,
+    "GR_minus_flat_y": 1.6902097611337384e-09,
+    "GR_minus_unit_flat_lapse_y": 1.6902197342744831e-09
+  },
+  "y_GR_paper": 1.6902127659574468e-09,
+  "u_at_solar_radius": 4.759518855375e-13,
+  "u_at_spacecraft": 8.6349247455375,
+  "R_star": 282928762.06684786,
+  "angular_momentum_threshold_in_r_s": 0.0023153641268592543,
+  "angular_momentum_error_ceiling_in_r_s": 0.00023153641268592543,
+  "angular_momentum_threshold_in_metres": 6.8303241742348,
+  "angular_momentum_error_ceiling_in_metres": 0.6830324174234801,
+  "outer_weak_field_abs_y_per_unit_constant_delta_B": 3.4363933578739534e-08,
+  "weighted_delta_B_error_scale": 2.9100277408832077e-08,
+  "u_inner_principal_k_r": 953827.2292048061,
+  "inner_B_coefficient_in_units_lambda_epsilon": 13.85640646055102,
+  "inner_A_coefficient_in_units_lambda_epsilon": -9.237604307034013
+}

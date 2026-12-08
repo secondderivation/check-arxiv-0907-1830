@@ -1,0 +1,25 @@
+{
+ "_about": "Convention sheet for arXiv:0907.1830v1 (G4), committed at V1 before any computation. Equation numbers follow the arXiv PDF (pdftotext), TeX labels in brackets.",
+ "units": "G = c = 1; rho = r/r_s with r_s = 2.95e3 m (Sun); velocities in units of c.",
+ "metric": "ds^2 = -A dt^2 + dr^2/B + r^2 dOmega^2, A = 1 - 1/rho + eps c1 rho^p, B = 1 - 1/rho + eps c2 rho^p (Eq. [REDG]), first order in eps only.",
+ "deflection": "theta(rho) = 2 phi(rho0, rho) - pi with phi from Eq. [eq:phia]; theta_eps is the first-order coefficient times eps. One leg contributes half of theta_eps (C2).",
+ "cassini": "y = 2 (v1 l0 + v0 l1)/(l0 + l1) theta (Eq. [eq:Cs1]); l1 >> l0 so the prefactor tends to v0 = v_Earth. y_GR = 4 v_Earth/rho0 (Eq. [eq:Cs3]). Thresholds as printed: y_eps < 1e-14 and y_eps/y_GR < 1e-4.",
+ "model_A": "c1 = -(16/3) sqrt(3) lambda, c2 = 8 sqrt(3) lambda, p = 3 (Eq. [eq:c1c2mod1]); |c1 - c2| = (40/3) sqrt(3) |lambda|; lambda > 0 assumed for the bounds.",
+ "inputs_as_printed": {
+  "eps": 1e-46,
+  "rho0": 235000.0,
+  "rho_Earth": 50800000.0,
+  "rho_Earth_perihelion": 49800000.0,
+  "rho_Cass": 485000000.0,
+  "v_Earth": 9.93e-05,
+  "H_kms_Mpc": 70,
+  "r_s_m": 2950.0
+ },
+ "rounding": "Printed bounds have one significant figure: a value N x 10^k stands for [N - 0.5, N + 0.5] x 10^k.",
+ "domain": "Amended 2026-12-01 (r3): x = rho/rho_max with rho_max = |lambda eps|^(-1/4); x^4 is a scale diagnostic for the paper's asymptotic domain, not a remainder estimate (the second-order coefficients differ for the two metric functions, TeX lines 1371-1388, 1395-1432). 'inside' x < 0.1; 'edge' 0.1 <= x < 1 caution only; x^4 >= 1 sets outside_domain_flag: the stated approximation provides no justification there. No remainder is quantified and no shifted bound or headline impact is assigned. Radii per bound: deflection {rho0, rho_Earth}; Cassini {rho0, rho_Earth, rho_Cass}; perihelion {rho_Earth_perihelion = 4.98e7 as printed}.",
+ "quadrature": "Amended 2026-12-01: Q = (rho - rho0) P factored exactly; rho = rho0 + t^2; endpoint limit supplied; mpmath tanh-sinh at 50 digits on panels in t.",
+ "input_sources": {
+  "rho_Earth": "5.08e7, deflection/Cassini discussion (Earth at 1 AU)",
+  "rho_Earth_perihelion": "4.98e7, Sect. VI 'Perihelion shift', arXiv v1 TeX lines 1528-1536 (Earth perihelion, used for Eq. [peribound] and lambda < 2e5)"
+ }
+}

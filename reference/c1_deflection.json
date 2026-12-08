@@ -1,0 +1,44 @@
+{
+ "rho0": "1000.0",
+ "rho": "1000000.0",
+ "regularisation": "Q = (rb - r0) P factored symbolically; rb = r0 + t^2; endpoint limit supplied",
+ "cases": [
+  {
+   "p": 2,
+   "endpoint_limit": "2000000000*sqrt(1997)/1995003",
+   "theta_eps_coeff": "2001015963.93082",
+   "printed_leading": "2000000000.0",
+   "ratio": "1.00050798196541",
+   "within_1pct": true
+  },
+  {
+   "p": 3,
+   "endpoint_limit": "5292700000000000*sqrt(1997)/3984020991",
+   "theta_eps_coeff": "1.00051808340993e+15",
+   "printed_leading": "1.0e+15",
+   "ratio": "1.00051808340993",
+   "within_1pct": true
+  },
+  {
+   "p": 4,
+   "endpoint_limit": "6591400000000000000*sqrt(1997)/3984020991",
+   "theta_eps_coeff": "6.67003554166261e+20",
+   "printed_leading": "6.66666666666667e+20",
+   "ratio": "1.00050533124939",
+   "within_1pct": true
+  }
+ ],
+ "K1": {
+  "theta_GR": "0.00199994638296089",
+  "2_over_rho0": "0.002",
+  "endpoint_limit": "2*sqrt(1997)/1997",
+  "passed": true
+ },
+ "K2": {
+  "first_order_integrand_SdS": "0",
+  "passed": true
+ },
+ "C1_outcome": "reproduced",
+ "_script_sha256": "2cc41cab7bae96e18a726ac3d41f42cebef397676d1cf76e00f0aae44da013f4",
+ "_common_sha256": "2202d50df190a9a37b3baa292ea18d48dcffc9ab088bad1420f6383b51b8e06d"
+}

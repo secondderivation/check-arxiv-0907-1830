@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Cite the reviewed paper as well as this check."
+title: "Second Derivation review of 0907.1830v1"
+version: 0.1.0-rc2
+authors:
+  - name: Second Derivation
+url: https://github.com/secondderivation/check-arxiv-0907-1830
+references:
+  - type: article
+    title: "Solar system constraints on f(G) gravity models"
+    authors:
+      - name: "A. De Felice"
+      - name: "S. Tsujikawa"
+    url: https://arxiv.org/abs/0907.1830v1

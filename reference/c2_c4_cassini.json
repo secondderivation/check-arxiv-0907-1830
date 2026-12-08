@@ -1,0 +1,89 @@
+{
+ "C2": {
+  "ratio_derived": "eps*rho0**2*(c1 - c2)*(rhoC**(p - 1) + rhoE**(p - 1))/(4*(p - 1))",
+  "ratio_minus_eq43_over_eq43": "rhoC**(1 - p)*rhoE**(p - 1)",
+  "y_eps_minus_eq105": "0",
+  "y_GR_printed_inputs": 1.6902127659574468e-09,
+  "y_GR_stated": 1e-10,
+  "y_GR_ratio_to_stated": 16.902127659574468
+ },
+ "C3": {
+  "lambda_deflection": 1215339122272522.5,
+  "printed_deflection": 1000000000000000.0,
+  "deflection_reproduced": true,
+  "lambda_cassini_eq105": 1560599165783.9958,
+  "printed_cassini": 2000000000000.0,
+  "cassini_reproduced": true,
+  "lambda_cassini_ratio_form": 26377446325506.52,
+  "eps_alt_from_H_rs": 1.438490482010719e-46,
+  "lambda_cassini_eq105_eps_alt": 1084886681768.3728
+ },
+ "C4": {
+  "deflection": {
+   "lambda": 1215339122272522.5,
+   "rho_max": 53558157.7931324,
+   "radii": {
+    "rho0": {
+     "rho": 235000.0,
+     "x": 0.004387753606232762,
+     "scale_x4": 3.7065420146936926e-10,
+     "class": "inside",
+     "outside_domain_flag": false
+    },
+    "rho_Earth": {
+     "rho": 50800000.0,
+     "x": 0.9485016306239332,
+     "scale_x4": 0.8093797367215119,
+     "class": "edge_caution",
+     "outside_domain_flag": false
+    }
+   }
+  },
+  "cassini": {
+   "lambda": 1560599165783.9958,
+   "rho_max": 282928799.8766294,
+   "radii": {
+    "rho0": {
+     "rho": 235000.0,
+     "x": 0.0008305976630957022,
+     "scale_x4": 4.759516311182509e-13,
+     "class": "inside",
+     "outside_domain_flag": false
+    },
+    "rho_Earth": {
+     "rho": 50800000.0,
+     "x": 0.179550473554305,
+     "scale_x4": 0.0010393126649031095,
+     "class": "edge_caution",
+     "outside_domain_flag": false
+    },
+    "rho_Cass": {
+     "rho": 485000000.0,
+     "x": 1.714212198303896,
+     "scale_x4": 8.634920129753558,
+     "class": "outside_stated_domain",
+     "outside_domain_flag": true
+    }
+   }
+  },
+  "perihelion_printed": {
+   "lambda": 200000.0,
+   "rho_max": 14953487812.212206,
+   "radii": {
+    "rho_Earth_perihelion_printed": {
+     "rho": 49800000.0,
+     "x": 0.0033303267187825814,
+     "scale_x4": 1.2301196803199997e-10,
+     "class": "inside",
+     "outside_domain_flag": false
+    }
+   }
+  },
+  "printed_prefactor_1e11": {
+   "eps^-1/4": 316227766016.83795
+  },
+  "eq42_eps_rho0^2_rhoC^(p-1)": 1.2990300625e-18
+ },
+ "_script_sha256": "c056185ab34c703f4ebd9542e14d81ec5fb8b9c34a380643791e1a8f9368a606",
+ "_common_sha256": "2202d50df190a9a37b3baa292ea18d48dcffc9ab088bad1420f6383b51b8e06d"
+}
